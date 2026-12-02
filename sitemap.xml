@@ -3,15 +3,15 @@
      Regenerate if final page paths change before launch (e.g. clean URLs for .html pages). -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.globalinterconnect.com/</loc><lastmod>2026-08-18</lastmod><priority>1.0</priority></url>
-  <url><loc>https://www.globalinterconnect.com/about.html</loc><lastmod>2026-08-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.globalinterconnect.com/capabilities.html</loc><lastmod>2026-08-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.globalinterconnect.com/devices.html</loc><lastmod>2026-08-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.globalinterconnect.com/solutions.html</loc><lastmod>2026-08-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.globalinterconnect.com/quality.html</loc><lastmod>2026-09-24</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.globalinterconnect.com/news.html</loc><lastmod>2026-09-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.globalinterconnect.com/faq.html</loc><lastmod>2026-08-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.globalinterconnect.com/insights.html</loc><lastmod>2026-08-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.globalinterconnect.com/quote.html</loc><lastmod>2026-08-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.globalinterconnect.com/who-we-are/</loc><lastmod>2026-08-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.globalinterconnect.com/capabilities/</loc><lastmod>2026-08-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.globalinterconnect.com/devices/</loc><lastmod>2026-08-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.globalinterconnect.com/expertise/</loc><lastmod>2026-08-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.globalinterconnect.com/quality/</loc><lastmod>2026-09-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.globalinterconnect.com/news/</loc><lastmod>2026-09-24</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.globalinterconnect.com/faq/</loc><lastmod>2026-08-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.globalinterconnect.com/insights/</loc><lastmod>2026-08-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.globalinterconnect.com/contact-us/</loc><lastmod>2026-08-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.globalinterconnect.com/4-steps-to-choosing-the-correct-medical-connector/</loc><lastmod>2023-06-19</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.globalinterconnect.com/a-message-from-our-ceo-the-benefits-of-our-model/</loc><lastmod>2020-06-19</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.globalinterconnect.com/accelerating-clinical-trials-for-a-vascular-care-medical-device-company/</loc><lastmod>2026-08-13</lastmod><priority>0.6</priority></url>

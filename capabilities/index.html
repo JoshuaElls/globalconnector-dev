@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="canonical" href="https://www.globalinterconnect.com/capabilities/" />
+    <meta name="robots" content="noindex, nofollow" /> <!-- STAGING ONLY - remove at launch -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Custom medical connector design and cable assembly manufacturing for energy-based medical devices, plus stamping, coating, connector electronics, clean room production, and value engineering. ISO 13485, FDA-registered." />
+  <title>Custom Medical Connectors &amp; Cable Assemblies | Value Engineering &amp; Capabilities | Global Interconnect, Inc.</title>
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:site_name"   content="Global Interconnect, Inc." />
+  <meta property="og:url"         content="https://www.globalinterconnect.com/capabilities/" />
+  <meta property="og:title"       content="Medical Cable &amp; Connector Capabilities | Global Interconnect, Inc." />
+  <meta property="og:description" content="Custom connector design, DFM reviews, cable assembly, clean room manufacturing, and manufacturing transfers — all under ISO 13485. Built to reduce your OEM costs." />
+  <meta property="og:image"       content="https://www.globalinterconnect.com/assets/images/capabilities/cleanroom.jpg" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="Medical Cable &amp; Connector Capabilities | Global Interconnect" />
+  <meta name="twitter:description" content="Custom connectors, cable assembly, DFM reviews, and clean room manufacturing. FDA-registered, ISO 13485." />
+  <link rel="icon" type="image/png" href="../assets/images/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* ===== PAGE-SPECIFIC STYLES ===== */
+
+    /* Banner Section */
+    .capabilities-banner {
+      position: relative;
+      background: linear-gradient(135deg, #1a472a 0%, #2d6e47 100%);
+      background-size: cover;
+      background-position: center;
+      min-height: 500px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .capabilities-banner::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image: url('../assets/images/capabilities/banner.jpg');
+      background-size: cover;
+      background-position: center;
+      opacity: 0.4;
+    }
+
+    .capabilities-banner-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      color: white;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 80px 40px;
+    }
+
+    .capabilities-banner h1 {
+      font-family: 'Barlow', sans-serif;
+      font-size: 56px;
+      font-weight: 700;
+      margin: 0 0 20px 0;
+      line-height: 1.2;
+    }
+
+    .capabilities-banner p {
+      font-size: 24px;
+      font-weight: 300;
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    @media (max-width: 768px) {
+      .capabilities-banner h1 {
+        font-size: 36px;
+      }
+      .capabilities-banner p {
+        font-size: 18px;
+      }
+      .capabilities-banner-content {
+        padding: 60px 30px;
+      }
+    }
+
+    /* Intro Section */
+    .capabilities-intro {
+      padding: 80px 40px;
+      background: #ffffff;
+    }
+
+    .capabilities-intro-content {
+      max-width: 1100px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .capabilities-intro h2 {
+      font-family: 'Barlow', sans-serif;
+      font-size: 42px;
+      font-weight: 700;
+      margin: 0 0 30px 0;
+      color: #1a1a1a;
+      line-height: 1.3;
+    }
+
+    .capabilities-intro p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #444;
+      margin: 0 0 20px 0;
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .capabilities-intro-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 40px;
+      margin-top: 60px;
+      padding-top: 60px;
+      border-top: 1px solid #e0e0e0;
+    }
+
+    .intro-stat-item {
+      text-align: center;
+    }
+
+    .intro-stat-number {
+      display: block;
+      font-family: 'Barlow', sans-serif;
+      font-size: 36px;
+      font-weight: 700;
+      color: #1a472a;
+      margin-bottom: 10px;
+    }
+
+    .intro-stat-label {
+      display: block;
+      font-size: 14px;
+      color: #666;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    @media (max-width: 768px) {
+      .capabilities-intro {
+        padding: 60px 30px;
+      }
+      .capabilities-intro h2 {
+        font-size: 32px;
+      }
+      .intro-stat-number {
+        font-size: 28px;
+      }
+    }
+
+    /* Capability Sections */
+    .capability-section {
+      padding: 80px 40px;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .capability-section:nth-child(even) {
+      background: #f9f9f9;
+    }
+
+    .capability-section:last-of-type {
+      border-bottom: none;
+    }
+
+    .capability-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .capability-section.reverse .capability-container {
+      direction: rtl;
+    }
+
+    .capability-section.reverse .capability-text {
+      direction: ltr;
+    }
+
+    .capability-image {
+      position: relative;
+      overflow: hidden;
+      border-radius: 8px;
+      min-height: 400px;
+    }
+
+    .capability-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .capability-text h3 {
+      font-family: 'Barlow', sans-serif;
+      font-size: 36px;
+      font-weight: 700;
+      margin: 0 0 20px 0;
+      color: #1a1a1a;
+      line-height: 1.3;
+    }
+
+    .capability-text p {
+      font-size: 16px;
+      line-height: 1.7;
+      color: #555;
+      margin: 0 0 20px 0;
+    }
+
+    .capability-text ul {
+      list-style: none;
+      padding: 0;
+      margin: 25px 0 0 0;
+    }
+
+    .capability-text li {
+      font-size: 16px;
+      line-height: 1.7;
+      color: #555;
+      margin-bottom: 12px;
+      padding-left: 24px;
+      position: relative;
+    }
+
+    .capability-text li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: #1a472a;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    @media (max-width: 768px) {
+      .capability-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .capability-section.reverse .capability-container {
+        direction: ltr;
+      }
+
+      .capability-image {
+        min-height: 300px;
+      }
+
+      .capability-text h3 {
+        font-size: 28px;
+      }
+
+      .capability-section {
+        padding: 60px 30px;
+      }
+    }
+
+    /* Stats Bar */
+    .capabilities-stats-bar {
+      background: #1a472a;
+      color: white;
+      padding: 60px 40px;
+      margin: 60px 0;
+    }
+
+    .capabilities-stats-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 40px;
+      text-align: center;
+    }
+
+    .capabilities-stats-item {
+      padding: 20px 0;
+    }
+
+    .capabilities-stats-number {
+      display: block;
+      font-family: 'Barlow', sans-serif;
+      font-size: 36px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .capabilities-stats-label {
+      display: block;
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      opacity: 0.9;
+    }
+
+    @media (max-width: 768px) {
+      .capabilities-stats-bar {
+        padding: 40px 30px;
+        margin: 40px 0;
+      }
+      .capabilities-stats-number {
+        font-size: 28px;
+      }
+      .capabilities-stats-container {
+        gap: 30px;
+      }
+    }
+
+    /* Transfer Section */
+    .manufacturing-transfer {
+      padding: 80px 40px;
+      background: linear-gradient(135deg, #f5f5f5 0%, #f9f9f9 100%);
+    }
+
+    .transfer-container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .transfer-header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .transfer-header h2 {
+      font-family: 'Barlow', sans-serif;
+      font-size: 42px;
+      font-weight: 700;
+      margin: 0 0 30px 0;
+      color: #1a1a1a;
+      line-height: 1.3;
+    }
+
+    .transfer-content {
+      background: white;
+      padding: 50px;
+      border-radius: 8px;
+      border-left: 5px solid #1a472a;
+    }
+
+    .transfer-content p {
+      font-size: 16px;
+      line-height: 1.7;
+      color: #555;
+      margin: 0 0 20px 0;
+    }
+
+    .transfer-content p:last-child {
+      margin-bottom: 0;
+    }
+
+    .transfer-content ul {
+      list-style: none;
+      padding: 0;
+      margin: 25px 0;
+    }
+
+    .transfer-content li {
+      font-size: 16px;
+      line-height: 1.7;
+      color: #555;
+      margin-bottom: 12px;
+      padding-left: 24px;
+      position: relative;
+    }
+
+    .transfer-content li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: #1a472a;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    @media (max-width: 768px) {
+      .manufacturing-transfer {
+        padding: 60px 30px;
+      }
+      .transfer-header h2 {
+        font-size: 32px;
+      }
+      .transfer-content {
+        padding: 40px 30px;
+      }
+    }
+
+    /* CTA Section */
+    .capabilities-cta {
+      padding: 80px 40px;
+      background: #1a472a;
+      color: white;
+      text-align: center;
+    }
+
+    .capabilities-cta-content {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .capabilities-cta h2 {
+      font-family: 'Barlow', sans-serif;
+      font-size: 42px;
+      font-weight: 700;
+      margin: 0 0 20px 0;
+      line-height: 1.3;
+    }
+
+    .capabilities-cta p {
+      font-size: 18px;
+      margin: 0 0 40px 0;
+      line-height: 1.5;
+      opacity: 0.95;
+    }
+
+    .capabilities-cta .btn {
+      margin-top: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .capabilities-cta {
+        padding: 60px 30px;
+      }
+      .capabilities-cta h2 {
+        font-size: 32px;
+      }
+      .capabilities-cta p {
+        font-size: 16px;
+      }
+    }
+      .transfer-content a { color: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    .transfer-content a:hover { color: #8BC342; }
+      .cap-index { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-top:32px; text-align:left; }
+    .cap-index-card { display:flex; flex-direction:column; gap:4px; padding:16px 18px; background:#fff; border:1px solid #dfe6dc; border-radius:10px; text-decoration:none; color:#1a1a1a; transition:border-color .2s, transform .2s; }
+    .cap-index-card:hover { border-color:#8BC342; transform:translateY(-2px); }
+    .cap-index-num { font-size:.75rem; font-weight:700; letter-spacing:.08em; color:#8BC342; }
+    .cap-index-card strong { font-size:1rem; line-height:1.3; }
+    .cap-index-card span:last-child { font-size:.85rem; color:#666; line-height:1.4; }
+    .capability-section { scroll-margin-top:90px; }
+    .cap-more-link { display:inline-block; margin-top:16px; font-weight:600; color:#1b5e3f; text-decoration:none; }
+    .cap-more-link:hover { text-decoration:underline; }
+    @media (max-width:1024px){ .cap-index{ grid-template-columns:repeat(2,1fr);} }
+    @media (max-width:520px){ .cap-index{ grid-template-columns:1fr;} }
+      .comparison-section {
+      padding: 88px 24px;
+      background: #f8faf9;
+    }
+
+    .comparison-inner {
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+
+    .comparison-header {
+      text-align: center;
+      margin-bottom: 52px;
+    }
+
+    .comparison-header .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #1a4d3e;
+      margin-bottom: 12px;
+    }
+
+    .comparison-header h2 {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 700;
+      color: #1a1a1a;
+      margin-bottom: 14px;
+      margin-top: 0;
+    }
+
+    .comparison-header p {
+      font-size: 1rem;
+      color: #666;
+      max-width: 560px;
+      margin: 0 auto;
+    }
+
+    .comparison-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+
+    .comp-card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    }
+
+    .comp-card-head {
+      padding: 22px 28px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .comp-card-head.custom { background: #1a4d3e; color: white; }
+    .comp-card-head.ots    { background: #f0f0f0; color: #444; }
+
+    .comp-card-head h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .comp-card-head p {
+      font-size: 0.85rem;
+      margin: 4px 0 0;
+      opacity: 0.85;
+    }
+
+    .comp-card-body {
+      padding: 0;
+    }
+
+    .comp-row {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      border-bottom: 1px solid #eee;
+    }
+
+    .comp-row:last-child { border-bottom: none; }
+
+    .comp-row-label {
+      padding: 14px 20px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #1a1a1a;
+      border-right: 1px solid #eee;
+      background: #fafafa;
+      display: flex;
+      align-items: center;
+    }
+
+    .comp-row-val {
+      padding: 14px 20px;
+      font-size: 0.85rem;
+      color: #444;
+      line-height: 1.5;
+      display: flex;
+      align-items: center;
+    }
+
+    .comp-card.custom .comp-row-val { color: #1a4d3e; font-weight: 500; }
+
+    .recommendation-box {
+      background: white;
+      border-radius: 10px;
+      padding: 24px 28px;
+      border-left: 5px solid #1a4d3e;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+
+    .recommendation-box strong { color: #1a4d3e; }
+    .recommendation-box p { margin: 0; font-size: 0.95rem; line-height: 1.65; color: #333; }
+    .cap-tier { max-width: 1100px; margin: 72px auto 8px; padding: 0 24px; text-align: center; }
+    .cap-tier-label, .cap-index-label { display:inline-block; font-size:.75rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:#8BC342; }
+    .cap-tier h2 { font-size: 2rem; margin: 6px 0 8px; }
+    .cap-tier p { color:#666; max-width: 640px; margin: 0 auto; }
+    .cap-index-group { margin-top: 26px; text-align:left; }
+    .cap-index-group .cap-index { margin-top: 8px; }
+    .cap-quality-pointer { padding: 40px 24px 72px; }
+    .cap-quality-inner { max-width: 900px; margin: 0 auto; background:#f3f7ef; border-left:4px solid #8BC342; border-radius:8px; padding:24px 28px; }
+    .cap-quality-inner h3 { margin:0 0 6px; color:#1b5e3f; }
+    .cap-quality-inner p { margin:0; color:#444; }
+    .cap-quality-inner a { font-weight:600; color:#1b5e3f; }
+    #custom-vs-ots { scroll-margin-top: 90px; }
+    @media (max-width: 900px) { .comparison-cards { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-container" aria-label="Main">
+      <a href="../" class="nav-logo">
+        <img src="../assets/images/logos/logo-white.svg" alt="Global Interconnect, Inc." class="logo-img" />
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li class="has-dropdown"><a href="../capabilities/" class="active" aria-current="page">Capabilities</a>
+          <ul class="dropdown">
+            <li><a href="../capabilities/#cap-connectors">Custom Connectors</a></li>
+            <li><a href="../capabilities/#cap-cable">Cable Assemblies</a></li>
+            <li><a href="../capabilities/#cap-stamping">Stamping &amp; Contacts</a></li>
+            <li><a href="../capabilities/#cap-coating">Coating &amp; Surface Treatment</a></li>
+            <li><a href="../capabilities/#cap-pcba">Connector Electronics</a></li>
+            <li><a href="../capabilities/#cap-cleanroom">Clean Room Manufacturing</a></li>
+            <li><a href="../capabilities/#cap-device-build">Subassembly &amp; Device Builds</a></li>
+            <li class="dropdown-divider"><a href="../quality/">Quality &amp; Compliance</a></li>
+          </ul>
+        </li>
+        <li><a href="../expertise/">How We Work</a></li>
+        <li><a href="../devices/">Applications</a></li>
+        <li class="has-dropdown"><a href="../insights/">Resources</a>
+          <ul class="dropdown">
+            <li><a href="../insights/">Insights</a></li>
+            <li><a href="../news/">News</a></li>
+            <li><a href="../faq/">FAQ</a></li>
+          </ul>
+        </li>
+        <li><a href="../who-we-are/">About</a></li>
+        <li><a href="../contact-us/" class="nav-cta">Get a Quote</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== PAGE BANNER ===== -->
+  <section class="capabilities-banner">
+    <div class="capabilities-banner-content">
+      <h1>Cable &amp; Connector Capabilities</h1>
+      <p>Custom Connector Design &amp; Cable Assembly for Energy-Based Medical Devices</p>
+    </div>
+  </section>
+
+  <!-- ===== INTRO SECTION ===== -->
+  <section class="capabilities-intro">
+    <div class="capabilities-intro-content">
+      <h2>Custom Medical Connectors &amp; Cable Assemblies, Value-Engineered</h2>
+      <p>Gii designs and manufactures custom connectors and cable assemblies for energy-based medical devices &mdash; plus the contacts, coatings, and electronics inside them. Every program is value-engineered: our engineers design purpose-built connectors instead of defaulting to expensive branded parts, and review every design for manufacturability before anything is built. Engineering is in the US; manufacturing is in Dongguan, China and Heredia, Costa Rica.</p>
+<div class="cap-index-group"><span class="cap-index-label">Core</span>
+<div class="cap-index">
+<a class="cap-index-card" href="#cap-connectors"><span class="cap-index-num">01</span><strong>Custom Connector Design</strong><span>Purpose-built connectors instead of branded premiums</span></a>
+<a class="cap-index-card" href="#cap-cable"><span class="cap-index-num">02</span><strong>Cable Assembly</strong><span>Wire cut to finished assembly</span></a>
+</div></div>
+<div class="cap-index-group"><span class="cap-index-label">Inside the Interconnect</span>
+<div class="cap-index">
+<a class="cap-index-card" href="#cap-stamping"><span class="cap-index-num">03</span><strong>Stamping &amp; Contacts</strong><span>Precision contacts, pins, and shields</span></a>
+<a class="cap-index-card" href="#cap-coating"><span class="cap-index-num">04</span><strong>Coating &amp; Surface Treatment</strong><span>Lubricity, biocompatible, electrical</span></a>
+<a class="cap-index-card" href="#cap-pcba"><span class="cap-index-num">05</span><strong>Connector Electronics</strong><span>PCB assembly for connector electronics</span></a>
+</div></div>
+<div class="cap-index-group"><span class="cap-index-label">Around It</span>
+<div class="cap-index">
+<a class="cap-index-card" href="#cap-cleanroom"><span class="cap-index-num">06</span><strong>Clean Room Manufacturing</strong><span>ISO 8 clean room production</span></a>
+<a class="cap-index-card" href="#cap-device-build"><span class="cap-index-num">07</span><strong>Subassembly &amp; Device Builds</strong><span>From cable subassembly to finished device</span></a>
+<a class="cap-index-card" href="#cap-validation"><span class="cap-index-num">08</span><strong>Quality &amp; Validation</strong><span>ISO 13485, IQ/OQ/PQ, DHR/DHF</span></a>
+</div></div>
+    </div>
+  </section>
+
+  <!-- ===== CAPABILITY SECTIONS ===== -->
+
+  <!-- Custom Connector Design & Molding -->
+  
+  <div class="cap-tier">
+    <span class="cap-tier-label">Core</span>
+    <h2>Connectors &amp; Cable Assemblies</h2>
+    <p>The heart of every program we build &mdash; custom connectors and the cable assemblies they terminate.</p>
+  </div>
+<section id="cap-connectors" class="capability-section">
+    <div class="capability-container">
+      <div class="capability-image">
+        <img src="../assets/images/capabilities/molding.jpg" alt="Custom Connector Design & Molding" />
+      </div>
+      <div class="capability-text">
+        <h3>Custom Connector Design &amp; Engineering</h3>
+        <p>This is the core of what Gii does and where the greatest cost savings are found. Rather than specifying expensive branded connectors, our engineers design purpose-built alternatives — push-pull, locking, non-locking, and breakaway configurations — that match your clinical and regulatory requirements at a dramatically lower per-unit cost. Biocompatible, durable, and engineered from the ground up for your specific device.</p>
+        <ul>
+          <li>Biocompatible material selection and validation</li>
+          <li>Push-pull, locking, and non-locking configurations</li>
+          <li>Backward compatible design engineering</li>
+          <li>Miniaturization and tight tolerance capabilities</li>
+          <li>Full DFM review and process validation</li>
+          <li>1&ndash;30+ contacts per design</li>
+          <li>Bayonet and screw-locking styles</li>
+          <li>Single-use and reusable options</li>
+          <li>Custom overmolded housings and fully proprietary architectures</li>
+        </ul>
+        <a class="cap-more-link" href="#custom-vs-ots">Custom or off-the-shelf? See the decision guide &rarr;</a>
+      </div>
+    </div>
+  </section>
+<section id="cap-cable" class="capability-section reverse">
+    <div class="capability-container">
+      <div class="capability-image">
+        <img src="../assets/images/capabilities/assembly.jpg" alt="Cable Assembly Manufacturing" />
+      </div>
+      <div class="capability-text">
+        <h3>Cable Assembly Manufacturing</h3>
+        <p>Complete cable assembly from wire cutting and termination through final electrical test. We offer custom extruded wires, high-flex, shielded, coaxial, and multi-conductor cable options. Our DFM engineers review every design for opportunities to simplify construction, optimize materials, and reduce per-unit cost before production begins.</p>
+        <ul>
+          <li>Custom wire extrusion and formulation</li>
+          <li>High-flex, shielded, and coaxial options</li>
+          <li>Multi-conductor cable capabilities</li>
+          <li>Full traceability from raw material to shipment</li>
+          <li>Single-use and reusable versions</li>
+          <li>Biocompatible jacketing</li>
+          <li>Custom length, color, and termination</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+<!-- ═══════════════════════════════════════════════════════════
+       CUSTOM VS. OFF-THE-SHELF
+  ═══════════════════════════════════════════════════════════ -->
+  <section class="comparison-section section-anchor" id="custom-vs-ots">
+    <div class="comparison-inner">
+
+      <div class="comparison-header">
+        <span class="eyebrow">Decision Guide</span>
+        <h2>Custom Solution vs. Off-the-Shelf</h2>
+        <p>A practical side-by-side to help you evaluate the right path for your program.</p>
+      </div>
+
+      <div class="comparison-cards">
+
+        <!-- CUSTOM -->
+        <div class="comp-card custom">
+          <div class="comp-card-head custom">
+            <div>
+              <h3>✦ Choose Custom (Gii Recommends)</h3>
+              <p>When standard solutions fall short of your requirements</p>
+            </div>
+          </div>
+          <div class="comp-card-body">
+            <div class="comp-row"><span class="comp-row-label">Fit</span><span class="comp-row-val">Unique form factor required</span></div>
+            <div class="comp-row"><span class="comp-row-label">Contacts</span><span class="comp-row-val">10+ contacts in tight space</span></div>
+            <div class="comp-row"><span class="comp-row-label">Performance</span><span class="comp-row-val">High-voltage, RF, or EMI-critical</span></div>
+            <div class="comp-row"><span class="comp-row-label">Volume</span><span class="comp-row-val">&gt;10K units/year; tooling justified</span></div>
+            <div class="comp-row"><span class="comp-row-label">Material</span><span class="comp-row-val">PTFE, PFA, or biocomp. coatings needed</span></div>
+            <div class="comp-row"><span class="comp-row-label">Use Type</span><span class="comp-row-val">Single-use breakaway or sterilized</span></div>
+            <div class="comp-row"><span class="comp-row-label">Regulatory</span><span class="comp-row-val">510(k) predicate advantage</span></div>
+            <div class="comp-row"><span class="comp-row-label">Timeline</span><span class="comp-row-val">Can absorb 6–9 mo. eng. phase</span></div>
+            <div class="comp-row"><span class="comp-row-label">Supply</span><span class="comp-row-val">Sole-source partnership preferred</span></div>
+          </div>
+        </div>
+
+        <!-- OTS -->
+        <div class="comp-card ots">
+          <div class="comp-card-head ots">
+            <div>
+              <h3>Off-the-Shelf Adaptation</h3>
+              <p>When standard components can meet your needs</p>
+            </div>
+          </div>
+          <div class="comp-card-body">
+            <div class="comp-row"><span class="comp-row-label">Fit</span><span class="comp-row-val">Standard form factors work fine</span></div>
+            <div class="comp-row"><span class="comp-row-label">Contacts</span><span class="comp-row-val">Fewer than 10, standard configs</span></div>
+            <div class="comp-row"><span class="comp-row-label">Performance</span><span class="comp-row-val">Standard electrical specs sufficient</span></div>
+            <div class="comp-row"><span class="comp-row-label">Volume</span><span class="comp-row-val">Low-to-medium; cost-sensitive</span></div>
+            <div class="comp-row"><span class="comp-row-label">Material</span><span class="comp-row-val">Commercial polymers acceptable</span></div>
+            <div class="comp-row"><span class="comp-row-label">Use Type</span><span class="comp-row-val">Connector reused across procedures</span></div>
+            <div class="comp-row"><span class="comp-row-label">Regulatory</span><span class="comp-row-val">Leveraging established predicates</span></div>
+            <div class="comp-row"><span class="comp-row-label">Timeline</span><span class="comp-row-val">Need to launch in &lt;6 months</span></div>
+            <div class="comp-row"><span class="comp-row-label">Supply</span><span class="comp-row-val">Multi-source, vendor-agnostic OK</span></div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="recommendation-box">
+        <p><strong>Gii's Recommendation:</strong> When in doubt, start with an engineering conversation. We'll help you evaluate cost, timeline, and regulatory implications — then recommend the best path forward, whether that's custom engineering or smart adaptation of existing standards.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="cap-tier">
+    <span class="cap-tier-label">Inside the Interconnect</span>
+    <h2>Contacts, Coatings &amp; Electronics</h2>
+    <p>The components inside your connector and cable, engineered for your device instead of pulled from a catalog.</p>
+  </div>
+<section id="cap-stamping" class="capability-section">
+    <div class="capability-container">
+      <div class="capability-image">
+        <img src="../assets/images/capabilities/machining.jpg" alt="Metal Stamping & Machining" />
+      </div>
+      <div class="capability-text">
+        <h3>Metal Stamping &amp; Contact Fabrication</h3>
+        <p>Precision stamping and CNC machining of connector contacts, pins, shields, and housings to tight tolerances and high volume. Part of the custom connector design process — engineering the specific metal contact geometry your device needs rather than defaulting to a standard component that may be over-specified and overpriced.</p>
+        <ul>
+          <li>Precision stamping and forming</li>
+          <li>CNC machining capabilities</li>
+          <li>Connector contacts and shields</li>
+          <li>Tight tolerances at volume scale</li>
+          <li>Material expertise and supply chain</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+<section id="cap-coating" class="capability-section reverse">
+    <div class="capability-container">
+      <div class="capability-image">
+        <img src="../assets/images/capabilities/coating.jpg" alt="Coating & Surface Treatment" />
+      </div>
+      <div class="capability-text">
+        <h3>Coating &amp; Surface Treatment</h3>
+        <p>Lubricity, biocompatible, and electrical performance coatings applied to cables and connectors with precision and validated consistency. Material and coating specifications are reviewed as part of our DFM process — ensuring you're using the right coating for your application, not an over-specified one that inflates your unit cost.</p>
+        <ul>
+          <li>Lubricity coatings for device insertion</li>
+          <li>Biocompatible surface treatments</li>
+          <li>Electrical performance coatings</li>
+          <li>Single-use and reusable device support</li>
+          <li>Process validation and documentation</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+<section id="cap-pcba" class="capability-section">
+    <div class="capability-container">
+      <div class="capability-image">
+        <img src="../assets/images/capabilities/pcba.jpg" alt="PCB Assembly (PCBA)" />
+      </div>
+      <div class="capability-text">
+        <h3>Connector Electronics</h3>
+        <p>Surface-mount and through-hole PCB assembly for the electronics that live inside and around your cable and connector assemblies. IPC Class 2/3 standards with full component traceability, automated optical inspection (AOI), and X-ray inspection — precision electronics as part of a fully integrated cable and connector build.</p>
+        <ul>
+          <li>SMT and through-hole assembly</li>
+          <li>IPC Class 2/3 standards compliance</li>
+          <li>Full component traceability</li>
+          <li>AOI and X-ray inspection</li>
+          <li>Medical-grade quality assurance</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="cap-tier">
+    <span class="cap-tier-label">Around It</span>
+    <h2>Clean Room, Device Builds &amp; Quality</h2>
+    <p>Supporting capabilities for programs that need them &mdash; always built around the cable and connector.</p>
+  </div>
+<section id="cap-cleanroom" class="capability-section reverse">
+    <div class="capability-container">
+      <div class="capability-image">
+        <img src="../assets/images/capabilities/cleanroom.jpg" alt="Clean Room Manufacturing" />
+      </div>
+      <div class="capability-text">
+        <h3>Clean Room Manufacturing</h3>
+        <p>Dedicated ISO 8 clean room space with in-house sterilization — purpose-built for sterile and critical medical cable and connector assembly. Producing cables and connectors in a controlled environment within the same facility that does your molding and stamping eliminates costly transfer steps and keeps your sterile supply chain tight.</p>
+        <ul>
+          <li>ISO 8 clean room production</li>
+          <li>In-house sterilization chambers</li>
+          <li>Sterile device manufacturing support</li>
+          <li>Critical device production capabilities</li>
+          <li>Environmental monitoring and controls</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+<section id="cap-device-build" class="capability-section">
+    <div class="capability-container">
+      <div class="capability-image">
+        <img src="../assets/images/capabilities/subassembly.jpg" alt="Electromechanical Assembly" />
+      </div>
+      <div class="capability-text">
+        <h3>Subassembly &amp; Device Builds</h3>
+        <p>Cables and connectors are Gii's core — but our engineering and manufacturing infrastructure is built to go further. For OEM partners who need it, we support complete device-level production: full electromechanical assembly, multi-component subassembly, and finished medical device builds under ISO 13485. Whether you need a single sub-build handled or a complete turnkey program, Gii can be the single accountable partner from cable and connector sub-assembly through finished goods.</p>
+        <ul>
+          <li>Cable-to-device subassembly integration</li>
+          <li>Complete electromechanical device builds</li>
+          <li>Multi-component and multi-supplier coordination</li>
+          <li>In-process quality controls at every stage</li>
+          <li>Prototype through volume production</li>
+          <li>ISO 13485 quality management throughout</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <!-- Quality (pointer to the Quality page) -->
+  <section id="cap-validation" class="cap-quality-pointer">
+    <div class="cap-quality-inner">
+      <h3>Quality &amp; Validation</h3>
+      <p>Every capability on this page runs under our ISO 13485 quality management system, with IQ/OQ/PQ validation and full DHR/DHF documentation. <a href="../quality/">See our Quality &amp; Compliance page &rarr;</a></p>
+    </div>
+  </section>
+
+
+
+  <!-- ===== BRIDGE TO EXPERTISE (situations) ===== -->
+  <section class="manufacturing-transfer">
+    <div class="transfer-container">
+      <div class="transfer-header">
+        <h2>That's What We Make. Here's How We Work.</h2>
+      </div>
+      <div class="transfer-content">
+        <p>Most OEMs come to Gii with a specific challenge, not a shopping list. See how these capabilities come together at each stage of a program:</p>
+        <ul>
+          <li><a href="../expertise/#cost-down">Cutting cost on an existing cable or connector assembly</a></li>
+          <li><a href="../expertise/#transfer">Transferring a program without disrupting production</a></li>
+          <li><a href="../expertise/#scale">Scaling a program to high volume</a></li>
+          <li><a href="../expertise/#next-gen">Costing down the next generation of an existing product</a></li>
+          <li><a href="../expertise/#new-program">Starting a new program</a></li>
+          <li><a href="../expertise/#custom-connector">Designing a connector when nothing off-the-shelf fits</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROVEN RESULTS CALLOUT ===== -->
+  <section style="background:#122E18; padding:60px 20px;">
+    <div style="max-width:1000px; margin:0 auto; display:flex; align-items:center; justify-content:center; gap:40px; flex-wrap:wrap;">
+      <div style="font-size:3.4rem; font-weight:800; color:#8BC342; line-height:1;">$7M</div>
+      <div style="max-width:600px;">
+        <p style="color:#ffffff; font-size:1.15rem; line-height:1.6; margin:0 0 12px;">That's what Gii's value engineering saved a $5&nbsp;billion orthopedics OEM across 500,000 pieces — by re-engineering a six-component connector assembly down to two and consolidating three suppliers into one.</p>
+        <a href="../#case-study" style="color:#8BC342; font-weight:600; text-decoration:none;">Read the case study &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA SECTION ===== -->
+  <section class="capabilities-cta">
+    <div class="capabilities-cta-content">
+      <h2>Ready to Start a Cost-Down Review?</h2>
+      <p>Send us your current cable or connector assembly details and we'll run a free DFM analysis — showing you exactly where the cost opportunities are. No commitment required.</p>
+      <a href="../?inquiry=cost-down-review#contact" class="btn btn-primary">Request a Free Cost-Down Review</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="../assets/images/logos/logo-white.svg" alt="Global Interconnect, Inc." class="footer-logo" />
+          <p>Global Interconnect (Gii) is a medical device cable and connector specialist that designs, value-engineers and manufactures custom connectors and cable assemblies for energy-based medical devices.</p>
+          <p class="footer-regions">Engineering in the US &middot; Manufacturing in China and Costa Rica</p>
+          <div class="footer-certs">
+            <span>FDA Registered</span>
+            <span>ISO 13485</span>
+          </div>
+        </div>
+
+        <div class="footer-nav-col">
+          <h4>Capabilities</h4>
+          <ul>
+            <li><a href="../capabilities/#cap-connectors">Custom Connectors</a></li>
+            <li><a href="../capabilities/#cap-cable">Cable Assemblies</a></li>
+            <li><a href="../capabilities/#cap-stamping">Stamping &amp; Contacts</a></li>
+            <li><a href="../capabilities/#cap-pcba">Connector Electronics</a></li>
+            <li><a href="../quality/">Quality &amp; Compliance</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-nav-col">
+          <h4>How We Work</h4>
+          <ul>
+            <li><a href="../expertise/#cost-down">Cost-Downs</a></li>
+            <li><a href="../expertise/#transfer">Program Transfers</a></li>
+            <li><a href="../expertise/#next-gen">Next-Generation Redesigns</a></li>
+            <li><a href="../expertise/#new-program">New Programs</a></li>
+            <li><a href="../devices/">Applications</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-nav-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="../who-we-are/">About</a></li>
+            <li><a href="../insights/">Insights</a></li>
+            <li><a href="../news/">News</a></li>
+            <li><a href="../faq/">FAQ</a></li>
+            <li><a href="https://www.globalinterconnect.com/careers/" target="_blank" rel="noopener">Careers</a></li>
+            <li><a href="../contact-us/">Get a Quote</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Global Interconnect, Inc. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/chatbot.js"></script>
+</body>
+</html>

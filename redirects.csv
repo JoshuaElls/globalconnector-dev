@@ -1,0 +1,52 @@
+old_url,new_url,note
+/who-we-are/,/who-we-are/,same URL (About)
+/capabilities/,/capabilities/,same URL
+/expertise/,/expertise/,same URL (How We Work)
+/devices/,/devices/,same URL (Applications)
+/quality/,/quality/,same URL
+/insights/,/insights/,same URL
+/contact-us/,/contact-us/,same URL (Get a Quote)
+/quality-certifications/,/quality/,
+/blog/,/insights/,
+/blog-test/,/insights/,
+/case-studies/,/insights/,
+/case-studies/custom-molded-cables/,/insights/,
+/case-studies/medical-cable-assemblies/,/insights/,
+/case-studies/hybrid-cable/,/insights/,
+/case-studies/custom-medical-connector/,/insights/,
+/case-studies/custom-connector-design/,/insights/,
+/case-studies/custom-molded-cable-assemblies/,/insights/,
+/products/,/capabilities/,
+/products/connectors/,/capabilities/#cap-connectors,
+/products/molding/,/capabilities/#cap-connectors,
+/products/extrusion/,/capabilities/#cap-cable,
+/products/assembly/,/capabilities/#cap-cable,
+/products/stamping/,/capabilities/#cap-stamping,
+/products/machining/,/capabilities/#cap-stamping,
+/products/circuit-boards/,/capabilities/#cap-pcba,
+/products/packaging/,/capabilities/,
+/products/sterilization/,/capabilities/#cap-cleanroom,
+/molding/,/capabilities/#cap-connectors,candidate for its own capability page later
+/tooling/,/capabilities/#cap-connectors,
+/extrusion/,/capabilities/#cap-cable,candidate for its own capability page later
+/assembly/,/capabilities/#cap-cable,candidate for its own capability page later
+/stamping/,/capabilities/#cap-stamping,candidate for its own capability page later
+/machining/,/capabilities/#cap-stamping,
+/coating/,/capabilities/#cap-coating,candidate for its own capability page later
+/printer-circuit-board-assembly/,/capabilities/#cap-pcba,
+/cleanroom/,/capabilities/#cap-cleanroom,candidate for its own capability page later
+/sterilization/,/capabilities/#cap-cleanroom,
+/packaging/,/capabilities/,
+/validation/,/quality/,
+/verification/,/quality/,
+/production/,/expertise/#scale,
+/value-engineering/,/expertise/#cost-down,
+/outcomes/,/expertise/,
+/expertise/project-planning/,/expertise/#new-program,
+/mobile-get-in-touch/,/contact-us/,
+/divi_overlay/get-in-touch/,/contact-us/,
+/careers/,OPEN,no careers page on the new site yet
+/privacy-policy/,OPEN,no privacy page on the new site yet
+/medevice-boston-2026-event-recap-key-takeaways/,OPEN,live article not yet migrated
+/global-interconnect-welcomes-isabel-bowman/,OPEN,live article not yet migrated
+/mdm-midwest-2026-event-recap-key-takeaways/,OPEN,live article not yet migrated

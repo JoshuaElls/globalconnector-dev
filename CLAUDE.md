@@ -41,6 +41,27 @@ www.globalinterconnect.com at launch. Owner: Josh (jbates897@gmail.com).
    capabilities title, and article canonical tags pointing at
    www.globalinterconnect.com.
 
+
+## Site structure (Dec 2026)
+
+- Main pages live at the SAME URLs as the current live WordPress site so search
+  rankings carry over: `/` (home), `/who-we-are/` (About), `/capabilities/`,
+  `/expertise/` (menu label "How We Work"), `/devices/` (menu label
+  "Applications"), `/quality/`, `/insights/`, `/news/`, `/faq/`,
+  `/contact-us/` (Get a Quote). Menu labels may change; URLs should not.
+- The old flat files (about.html, solutions.html, etc.) are redirect stubs so
+  links inside migrated articles keep working. Do not put content in them.
+- `redirects.csv` maps live-site URLs that have no new page to their new home.
+  Use it for real 301 redirects at launch.
+- Header and footer are generated: edit `tools/build_chrome.py`, then run
+  `python3 tools/build_chrome.py`. Do not hand-edit headers/footers per page.
+
+## Claims (decided 2026-12-02 — never reintroduce)
+
+Do not state: IEC 60601 compliance, "zero failure", 100% electrical testing,
+tariff advantages, or fast/faster Costa Rica lead times. Region order is
+always US, China, Costa Rica.
+
 ## Context
 
 - Production repo (live site fallback): JoshuaElls/GlobalConnector
