@@ -478,6 +478,15 @@
     .why-gii-link:hover { text-decoration:underline; }
       .situation-group-title { font-size:.85rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:#8BC342; max-width:1100px; margin:28px auto 12px; }
     .situation-actions { flex-direction:column; align-items:flex-start; gap:12px; }
+    /* compact situation jump row */
+    .sit-jump { width:min(1100px, calc(100vw - 48px)); position:relative; left:50%; transform:translateX(-50%); margin:28px 0 0; text-align:center; }
+    .sit-jump-title { font-size:1.15rem; margin:0 0 14px; color:#1b5e3f; }
+    .sit-jump-row { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:8px 8px; }
+    .sit-jump-group { font-size:.72rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:#8BC342; margin:0 4px 0 2px; }
+    .sit-jump-sep { width:1px; height:22px; background:#dfe6dc; margin:0 6px; }
+    .sit-pill { display:inline-block; padding:6px 12px; border:1px solid #cfdcc8; border-radius:999px; background:#fff; color:#1b5e3f; font-size:.84rem; font-weight:600; text-decoration:none; white-space:nowrap; transition:background .2s, border-color .2s, color .2s; }
+    .sit-pill:hover, .sit-pill:focus-visible { background:#346c2b; border-color:#346c2b; color:#fff; }
+    @media (max-width:760px){ .sit-jump { width:auto; left:auto; transform:none; margin:24px 0 0; } .sit-jump-sep { flex-basis:100%; width:0; height:0; margin:2px 0; } }
   </style>
 </head>
 <body>
@@ -536,18 +545,20 @@
 <div class="expertise-intro-text">
 <p>Every program comes to us with a specific job &mdash; a cost target, a transfer, a new design. Pick yours below to see how we work with you at each stage. (Looking for what we make? See our <a href="../capabilities/">capabilities</a>.)</p>
 </div>
-<h2 class="situation-picker-title">Where is your program today?</h2>
-<h3 class="situation-group-title">In production today</h3>
-<div class="situation-picker">
-<a class="situation-card" href="#cost-down"><span class="situation-num">01</span><span class="situation-label">Cut cost on an existing assembly</span><span class="situation-arrow">→</span></a>
-<a class="situation-card" href="#transfer"><span class="situation-num">02</span><span class="situation-label">Transfer a program to Gii</span><span class="situation-arrow">→</span></a>
-<a class="situation-card" href="#scale"><span class="situation-num">03</span><span class="situation-label">Scale a program to high volume</span><span class="situation-arrow">→</span></a>
+<nav class="sit-jump" aria-label="Jump to your situation">
+<h2 class="sit-jump-title">Where is your program today?</h2>
+<div class="sit-jump-row">
+<span class="sit-jump-group">In production</span>
+<a class="sit-pill" href="#cost-down">Cut cost</a>
+<a class="sit-pill" href="#transfer">Transfer to Gii</a>
+<a class="sit-pill" href="#scale">Scale up</a>
+<span class="sit-jump-sep" aria-hidden="true"></span>
+<span class="sit-jump-group">In development</span>
+<a class="sit-pill" href="#custom-connector">Custom connector</a>
+<a class="sit-pill" href="#new-program">New program</a>
+<a class="sit-pill" href="#next-gen">Next-gen cost-down</a>
 </div>
-<h3 class="situation-group-title">In development</h3>
-<div class="situation-picker">
-<a class="situation-card" href="#custom-connector"><span class="situation-num">04</span><span class="situation-label">Nothing off-the-shelf fits</span><span class="situation-arrow">→</span></a>
-<a class="situation-card" href="#new-program"><span class="situation-num">05</span><span class="situation-label">Start a new program</span><span class="situation-arrow">→</span></a>
-<a class="situation-card" href="#next-gen"><span class="situation-num">06</span><span class="situation-label">Cost down the next generation of a product</span><span class="situation-arrow">→</span></a>
+</nav>
 </div>
 </div>
 </section>
