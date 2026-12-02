@@ -1230,3 +1230,62 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
   .site-header:has(.nav-logo--home) .nav-container { height: var(--nav-h); }
   .logo-regions { font-size: .6rem; }
 }
+
+/* =====================================================================
+   UNIFIED COMPACT PAGE BANNERS (all inner nav pages)
+   One tight, branded band instead of tall photo/video heroes.
+   ===================================================================== */
+.about-hero, .capabilities-banner, .expertise-banner, .devices-hero,
+.insights-banner, .faq-hero, .quote-hero {
+  position: relative !important;
+  min-height: 0 !important;
+  height: auto !important;
+  display: block !important;
+  padding: calc(var(--nav-h) + 52px) 24px 52px !important;
+  text-align: center !important;
+  color: #fff !important;
+  background: linear-gradient(120deg, #0e3d2e 0%, #1e4a28 55%, #346c2b 100%) !important;
+  overflow: hidden !important;
+}
+.about-hero::before, .capabilities-banner::before, .expertise-banner::before,
+.insights-banner::before, .faq-hero::before, .quote-hero::before {
+  content: "" !important;
+  position: absolute !important; inset: 0 !important;
+  background: radial-gradient(circle at 88% 20%, rgba(139,195,66,.22), transparent 42%),
+              radial-gradient(circle at 8% 110%, rgba(139,195,66,.14), transparent 40%) !important;
+  opacity: 1 !important; filter: none !important; transform: none !important;
+  z-index: 0 !important; pointer-events: none !important;
+}
+.about-hero::after, .capabilities-banner::after, .expertise-banner::after,
+.insights-banner::after, .faq-hero::after, .quote-hero::after,
+.expertise-banner-bg, .expertise-banner-overlay,
+.devices-hero video, .devices-hero-overlay, .devices-hero .hero-scroll-hint { display: none !important; }
+
+.about-hero-content, .capabilities-banner-content, .expertise-banner-content,
+.devices-hero-content, .insights-banner-content, .faq-hero .container, .quote-hero .container {
+  position: relative !important; z-index: 1 !important;
+  max-width: 860px !important; margin: 0 auto !important; padding: 0 !important;
+  text-align: center !important; transform: none !important; opacity: 1 !important;
+}
+.about-hero h1, .capabilities-banner h1, .expertise-banner h1, .devices-hero h1,
+.insights-banner h1, .faq-hero h1, .quote-hero h1 {
+  font-family: 'Barlow', sans-serif !important;
+  font-size: clamp(1.9rem, 3.6vw, 2.7rem) !important;
+  font-weight: 800 !important; line-height: 1.15 !important;
+  color: #fff !important; margin: 6px 0 12px !important;
+}
+.about-hero p, .capabilities-banner p, .expertise-banner p, .devices-hero p,
+.insights-banner p, .faq-hero p, .quote-hero p {
+  font-size: 1.05rem !important; line-height: 1.6 !important;
+  color: rgba(255,255,255,.85) !important;
+  max-width: 720px !important; margin: 0 auto !important;
+}
+.devices-hero .eyebrow, .faq-hero .section-eyebrow, .quote-hero .section-eyebrow {
+  color: var(--green-accent) !important;
+}
+@media (max-width: 640px) {
+  .about-hero, .capabilities-banner, .expertise-banner, .devices-hero,
+  .insights-banner, .faq-hero, .quote-hero { padding: calc(var(--nav-h) + 32px) 16px 36px !important; }
+  .about-hero p, .capabilities-banner p, .expertise-banner p, .devices-hero p,
+  .insights-banner p, .faq-hero p, .quote-hero p { font-size: .98rem !important; }
+}

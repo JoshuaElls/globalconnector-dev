@@ -642,8 +642,9 @@
       .tl-h-item:focus-within .tl-h-year { color:#1a2a1a; }
       .tl-h-item:hover .tl-h-card,
       .tl-h-item:focus-within .tl-h-card {
-        opacity:1; visibility:visible; translate:0 0;
+        opacity:1; visibility:visible; translate:0 0; pointer-events:auto;
       }
+      .tl-h-card a { cursor:pointer; color:#346c2b; font-weight:600; text-decoration:underline; }
 
       .tl-h-viewport.is-panning .tl-h-card { opacity:0 !important; visibility:hidden !important; }
 
@@ -789,7 +790,7 @@
           <div class="tl-h-card">
             <span class="tl-h-year-badge">2019</span>
             <h3 class="tl-h-card-title">Nearshore in Costa Rica</h3>
-            <p class="tl-h-card-detail">With its nearshore facility in Heredia, Gii added US time-zone-aligned manufacturing — giving OEMs a flexible alternative to Asia-only production without sacrificing cost or quality.</p>
+            <p class="tl-h-card-detail">With its nearshore facility in Heredia, Gii added engineering and cable &amp; connector production in the Americas — a TAA-compliant, strategic alternative to Asia-only production without sacrificing cost or quality.</p>
           </div>
           <span class="tl-h-node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
           <span class="tl-h-year">2019</span>
@@ -835,6 +836,9 @@
         // dots) and gentle, speed-based scrolling only as the cursor nears an edge.
         function onMove(e) {
           if (!mq.matches) { velocity = 0; return; }
+          // Hold still while the cursor is over an open card so links inside it can be clicked
+          if (e.target.closest && e.target.closest('.tl-h-card')) { velocity = 0; viewport.style.cursor = 'auto'; return; }
+          viewport.style.cursor = '';
           var rect = viewport.getBoundingClientRect();
           var x = (e.clientX - rect.left) / rect.width;     // 0..1
           var dead = 0.28, maxSpeed = 13;                   // calm center 0.22..0.78 (pan only near edges)
@@ -983,14 +987,6 @@
           <p class="bio">Joined Gii in 2004 as Senior Account Executive. Todd's deep expertise in customer relationships and business development has driven Gii's strategic growth into a global contract manufacturing leader.</p>
         </div>
 
-        <div class="team-card">
-          <div class="team-card-img">
-            <img src="../assets/images/team/robert-gray.jpg" alt="Robert Gray, Chief Technical Officer" />
-          </div>
-          <h3>Robert Gray</h3>
-          <p class="title">Chief Technical Officer</p>
-          <p class="bio">Gii's longest-serving team member, Bob started as Engineering Manager and grew into the CTO role. His deep technical knowledge of electromechanical systems underpins every engineering decision Gii makes.</p>
-        </div>
 
         <!-- Row 2 -->
         <div class="team-card">
@@ -1161,7 +1157,7 @@
         <div class="loc-card loc-card-featured">
           <div class="loc-card-label">Nearshore Manufacturing</div>
           <h3>Heredia, Costa Rica</h3>
-          <p>Purpose-built nearshore manufacturing facility — US time zone alignment and audit access a short flight from any US hub.</p>
+          <p>Nearshore engineering and cable &amp; connector production — a TAA-compliant location and a strategic alternative to Asia manufacturing.</p>
         </div>
       </div>
     </div>
