@@ -24,7 +24,7 @@ PAGES = {
     'contact-us/index.html': 'quote',
 }
 
-DEFINING = ('Global Interconnect (Gii) is a medical device cable and connector specialist that designs, '
+DEFINING = ('Global Interconnect (Gii) is a medical device connector and cable assembly specialist that designs, '
             'value-engineers and manufactures custom connectors and cable assemblies for energy-based medical devices.')
 
 HEADER = '''<header class="site-header" id="site-header">

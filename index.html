@@ -5,19 +5,19 @@
   <link rel="canonical" href="https://www.globalinterconnect.com/" />
     <meta name="robots" content="noindex, nofollow" /> <!-- STAGING ONLY - remove at launch -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Global Interconnect (Gii) is a medical device cable and connector specialist that designs, value-engineers and manufactures custom connectors and cable assemblies for energy-based medical devices. ISO 13485, FDA-registered." />
-  <title>Global Interconnect, Inc. | Medical Device Cable &amp; Connector Specialists</title>
+  <meta name="description" content="Global Interconnect (Gii) is a medical device connector and cable assembly specialist that designs, value-engineers and manufactures custom connectors and cable assemblies for energy-based medical devices. ISO 13485, FDA-registered." />
+  <title>Global Interconnect, Inc. | Medical Device Connector &amp; Cable Assembly Specialists</title>
   <!-- Open Graph -->
   <meta property="og:type"        content="website" />
   <meta property="og:site_name"   content="Global Interconnect, Inc." />
   <meta property="og:url"         content="https://www.globalinterconnect.com/" />
-  <meta property="og:title"       content="Global Interconnect, Inc. | Medical Cable &amp; Connector Specialists" />
-  <meta property="og:description" content="FDA-registered, ISO 13485 medical cable &amp; connector specialists. Custom connectors and cable assemblies engineered to reduce OEM costs — proven $7M in savings for a single program." />
+  <meta property="og:title"       content="Global Interconnect, Inc. | Medical Device Connector &amp; Cable Assembly Specialists" />
+  <meta property="og:description" content="FDA-registered, ISO 13485 medical device connector &amp; cable assembly specialists. Custom connectors and cable assemblies engineered to reduce OEM costs — proven $7M in savings for a single program." />
   <meta property="og:image"       content="https://www.globalinterconnect.com/assets/images/production-facility.jpg" />
   <!-- Twitter Card -->
   <meta name="twitter:card"        content="summary_large_image" />
-  <meta name="twitter:title"       content="Global Interconnect, Inc. | Medical Cable &amp; Connector Specialists" />
-  <meta name="twitter:description" content="FDA-registered, ISO 13485 medical cable &amp; connector specialists. Custom engineering that drives real cost reduction for medical device OEMs." />
+  <meta name="twitter:title"       content="Global Interconnect, Inc. | Medical Device Connector &amp; Cable Assembly Specialists" />
+  <meta name="twitter:description" content="FDA-registered, ISO 13485 medical device connector &amp; cable assembly specialists. Custom engineering that drives real cost reduction for medical device OEMs." />
   <!-- Structured Data -->
   <script type="application/ld+json">
   {
@@ -102,11 +102,10 @@
     <div class="hero-content">
       <div class="hero-badge">FDA Registered &nbsp;·&nbsp; ISO 13485</div>
       <h1 class="hero-headline">
-        Medical Device Cable<br />
-        <span class="accent">&amp; Connector</span><br />
+        Medical Device<br />
+        <span class="accent">Connector &amp; Cable Assembly</span><br />
         Specialists
       </h1>
-      <p class="hero-tagline">Value-engineered from design through manufacturing.</p>
       <p class="hero-sub">
         New programs, next-generation redesigns, cost-downs and transfers &mdash; with engineering in the US and manufacturing in China and Costa Rica.
       </p>
@@ -128,7 +127,7 @@
         <div class="intro-text">
           <span class="section-eyebrow">Who We Are</span>
           <h2 class="section-title">Medical Device Cables & Connectors, Value-Engineered</h2>
-          <p>Global Interconnect, Inc. (Gii) specializes in medical device cables and connectors, offering engineering design and rapid prototyping in the US along with manufacturing in Asia and Central America.</p>
+          <p>Global Interconnect, Inc. (Gii) specializes in medical device cables and connectors, offering design support services and rapid prototyping in the US along with manufacturing in Asia and Central America.</p>
           <p>Our focus is energy-based medical devices, including radiofrequency (RF), ultrasonic, laser, and electrosurgical systems. We serve device makers in cardiac electrophysiology, orthopedics, urology, oncology, and pain management.</p>
           <p>Our <span class="accent" style="font-weight: 600;">Engineering First</span> focus lets us find value-engineering opportunities generalists miss — which is why leading OEMs come to us for the connectors and cable sub-assemblies inside their most demanding devices.</p>
           <a href="#advantage" class="btn btn-secondary">See the Gii Value Engineering Methodology</a>
@@ -459,6 +458,7 @@
       .cs-stat-num { font-size: 1.9rem; }
     }
   
+    @media (min-width: 769px) { .hero-headline { font-size: clamp(2.6rem, 5.2vw, 4rem); } }
     .hero-tagline { font-family: var(--font-display); font-size: clamp(1.1rem, 2.2vw, 1.4rem); font-weight: 600; color: var(--green-accent); margin: -0.5rem 0 1rem; }
     a.cap-card-link { display:block; color:inherit; text-decoration:none; }
     a.cap-card-link h3::after { content:' →'; color: var(--green-accent); }
@@ -789,31 +789,63 @@
 </g>
 </svg>
       </div>
-      <div class="locations-strip">
-        <div class="loc-strip-item">
-          <div class="loc-strip-label">Corporate HQ</div>
-          <div class="loc-strip-name">Pocasset, Massachusetts</div>
-          <div class="loc-strip-detail">Engineering &amp; Program Management</div>
+      <div class="locations-strip" role="tablist" aria-label="Gii locations">
+        <button type="button" class="loc-strip-item" role="tab" id="loc-tab-pocasset" aria-controls="loc-panel-pocasset" aria-selected="false" data-loc="pocasset">
+          <span class="loc-strip-label">Corporate HQ</span>
+          <span class="loc-strip-name">Pocasset, Massachusetts</span>
+          <span class="loc-strip-detail">Engineering &amp; Rapid Prototyping</span>
+          <span class="loc-strip-more" aria-hidden="true">Learn more</span>
+        </button>
+        <button type="button" class="loc-strip-item" role="tab" id="loc-tab-us-offices" aria-controls="loc-panel-us-offices" aria-selected="false" data-loc="us-offices">
+          <span class="loc-strip-label">US Offices</span>
+          <span class="loc-strip-name">Jacksonville, FL &amp; St. Louis, MO</span>
+          <span class="loc-strip-detail">Sales, Warehousing &amp; Distribution</span>
+          <span class="loc-strip-more" aria-hidden="true">Learn more</span>
+        </button>
+        <button type="button" class="loc-strip-item" role="tab" id="loc-tab-hong-kong" aria-controls="loc-panel-hong-kong" aria-selected="false" data-loc="hong-kong">
+          <span class="loc-strip-label">Asia HQ</span>
+          <span class="loc-strip-name">Hong Kong</span>
+          <span class="loc-strip-detail">Asia Operations &amp; Supply Chain</span>
+          <span class="loc-strip-more" aria-hidden="true">Learn more</span>
+        </button>
+        <button type="button" class="loc-strip-item" role="tab" id="loc-tab-dongguan" aria-controls="loc-panel-dongguan" aria-selected="false" data-loc="dongguan">
+          <span class="loc-strip-label">Manufacturing</span>
+          <span class="loc-strip-name">Dongguan, China</span>
+          <span class="loc-strip-detail">High-Volume Cable &amp; Connector Production</span>
+          <span class="loc-strip-more" aria-hidden="true">Learn more</span>
+        </button>
+        <button type="button" class="loc-strip-item loc-strip-highlight" role="tab" id="loc-tab-heredia" aria-controls="loc-panel-heredia" aria-selected="false" data-loc="heredia">
+          <span class="loc-strip-label">Nearshore Manufacturing</span>
+          <span class="loc-strip-name">Heredia, Costa Rica</span>
+          <span class="loc-strip-detail">Engineering · Cable &amp; Connector Production</span>
+          <span class="loc-strip-more" aria-hidden="true">Learn more</span>
+        </button>
+      </div>
+      <div class="loc-panels">
+        <div class="loc-panel" id="loc-panel-pocasset" role="tabpanel" aria-labelledby="loc-tab-pocasset" hidden>
+          <div class="loc-panel-photo" data-photo=""></div>
+          <div class="loc-panel-text"><span class="loc-strip-label">Global Headquarters</span><h3>Pocasset, Massachusetts</h3><p>Gii&rsquo;s home since 1995 and the hub for every customer-facing activity &mdash; sales, program management, and engineering.</p><p>Our US-based engineering team provides design support services and rapid prototyping here, so concepts become working prototypes quickly and your team works with one point of contact from prototype to volume.</p><div class="loc-panel-links"><a class="loc-panel-link" href="contact-us/">Talk to an engineer →</a></div></div>
+          <button type="button" class="loc-panel-close" aria-label="Close">&times;</button>
         </div>
-        <div class="loc-strip-item">
-          <div class="loc-strip-label">US Offices</div>
-          <div class="loc-strip-name">Jacksonville, FL &amp; St. Louis, MO</div>
-          <div class="loc-strip-detail">Sales, Warehousing &amp; Distribution</div>
+        <div class="loc-panel" id="loc-panel-us-offices" role="tabpanel" aria-labelledby="loc-tab-us-offices" hidden>
+          <div class="loc-panel-photo" data-photo=""></div>
+          <div class="loc-panel-text"><span class="loc-strip-label">US Offices &amp; Warehousing</span><h3>Jacksonville, Florida &amp; St. Louis, Missouri</h3><p>US offices and warehousing that keep sales support and distribution close to our customers &mdash; including stocking and logistics for programs that ship into the US.</p></div>
+          <button type="button" class="loc-panel-close" aria-label="Close">&times;</button>
         </div>
-        <div class="loc-strip-item">
-          <div class="loc-strip-label">Asia HQ</div>
-          <div class="loc-strip-name">Hong Kong</div>
-          <div class="loc-strip-detail">Asia Operations &amp; Supply Chain</div>
+        <div class="loc-panel" id="loc-panel-hong-kong" role="tabpanel" aria-labelledby="loc-tab-hong-kong" hidden>
+          <div class="loc-panel-photo" data-photo=""></div>
+          <div class="loc-panel-text"><span class="loc-strip-label">Asia Headquarters</span><h3>Hong Kong</h3><p>Our Asia headquarters manages Asia operations and supply chain in support of our high-volume programs.</p></div>
+          <button type="button" class="loc-panel-close" aria-label="Close">&times;</button>
         </div>
-        <div class="loc-strip-item">
-          <div class="loc-strip-label">Manufacturing</div>
-          <div class="loc-strip-name">Dongguan, China</div>
-          <div class="loc-strip-detail">High-Volume Cable &amp; Connector Production</div>
+        <div class="loc-panel" id="loc-panel-dongguan" role="tabpanel" aria-labelledby="loc-tab-dongguan" hidden>
+          <div class="loc-panel-photo" data-photo=""></div>
+          <div class="loc-panel-text"><span class="loc-strip-label">Manufacturing</span><h3>Dongguan, China</h3><p>High-volume cable and connector production for programs at scale.</p><div class="loc-panel-links"><a class="loc-panel-link" href="capabilities/">See our capabilities →</a></div></div>
+          <button type="button" class="loc-panel-close" aria-label="Close">&times;</button>
         </div>
-        <div class="loc-strip-item loc-strip-highlight">
-          <div class="loc-strip-label">Nearshore Manufacturing</div>
-          <div class="loc-strip-name">Heredia, Costa Rica</div>
-          <div class="loc-strip-detail">Engineering · Cable &amp; Connector Production</div>
+        <div class="loc-panel" id="loc-panel-heredia" role="tabpanel" aria-labelledby="loc-tab-heredia" hidden>
+          <div class="loc-panel-photo" data-photo=""></div>
+          <div class="loc-panel-text"><span class="loc-strip-label">Nearshore Manufacturing</span><h3>Heredia, Costa Rica</h3><p>Engineering and cable &amp; connector production in the Americas.</p><ul class="loc-panel-points"><li><strong>TAA-compliant location</strong> &mdash; supports OEMs selling into US federal and VA channels</li><li><strong>Trade-policy resilience</strong> &mdash; a second manufacturing region outside Asia</li><li><strong>Strategic alternative to Asia manufacturing</strong> &mdash; alongside our established production in China</li></ul><div class="loc-panel-links"><a class="loc-panel-link" href="?inquiry=costa-rica#contact">Ask about Costa Rica →</a><a class="loc-panel-link" href="faq/">Costa Rica FAQ →</a></div></div>
+          <button type="button" class="loc-panel-close" aria-label="Close">&times;</button>
         </div>
       </div>
     </div>
@@ -863,7 +895,62 @@
     @media (max-width: 600px) {
       .loc-strip-item { max-width: 100%; }
     }
+    button.loc-strip-item { font: inherit; display: flex; flex-direction: column; align-items: center; cursor: pointer; transition: border-color .2s, transform .2s, box-shadow .2s, background .2s; }
+    button.loc-strip-item span { display: block; }
+    button.loc-strip-item:hover, button.loc-strip-item:focus-visible { border-color: #8BC342; transform: translateY(-2px); box-shadow: 0 8px 20px rgba(14,61,46,.10); outline: none; }
+    button.loc-strip-item[aria-selected="true"] { background: #122E18; border-color: #122E18; }
+    button.loc-strip-item[aria-selected="true"] .loc-strip-name { color: #fff; }
+    button.loc-strip-item[aria-selected="true"] .loc-strip-detail { color: rgba(255,255,255,.8); }
+    .loc-strip-more { margin-top: 10px; font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #346c2b; }
+    button.loc-strip-item[aria-selected="true"] .loc-strip-more { color: #8BC342; }
+    .loc-panels { max-width: 1000px; margin: 18px auto 0; }
+    .loc-panel { position: relative; display: grid; grid-template-columns: 1fr; gap: 28px; background: #fff; border: 1px solid #dfe6dc; border-top: 4px solid #8BC342; border-radius: 12px; padding: 28px 32px; box-shadow: 0 14px 34px rgba(14,61,46,.10); text-align: left; animation: locIn .28s ease; }
+    .loc-panel[hidden] { display: none; }
+    .loc-panel.has-photo { grid-template-columns: 340px 1fr; }
+    .loc-panel-photo { display: none; border-radius: 8px; background: #eef1ea center/cover no-repeat; min-height: 220px; }
+    .loc-panel.has-photo .loc-panel-photo { display: block; }
+    .loc-panel h3 { font-size: 1.4rem; margin: 2px 0 10px; color: #1a1a1a; }
+    .loc-panel p { color: #444; line-height: 1.65; margin: 0 0 10px; }
+    .loc-panel-points { margin: 6px 0 4px; padding-left: 20px; color: #444; line-height: 1.6; list-style: disc; }
+    .loc-panel-points li::marker { color: #8BC342; }
+    .loc-panel-points li { margin-bottom: 6px; }
+    .loc-panel-links { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 12px; }
+    .loc-panel-link { font-weight: 600; color: #346c2b; text-decoration: none; }
+    .loc-panel-link:hover { text-decoration: underline; }
+    .loc-panel-close { position: absolute; top: 10px; right: 14px; background: none; border: 0; font-size: 26px; line-height: 1; color: #888; cursor: pointer; }
+    .loc-panel-close:hover { color: #1a1a1a; }
+    @keyframes locIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    @media (max-width: 760px) { .loc-panel, .loc-panel.has-photo { grid-template-columns: 1fr; padding: 24px 20px; } }
   </style>
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.locations-strip .loc-strip-item');
+      function closeAll() {
+        tabs.forEach(function (t) { t.setAttribute('aria-selected', 'false'); });
+        document.querySelectorAll('.loc-panel').forEach(function (p) { p.hidden = true; });
+      }
+      document.querySelectorAll('.loc-panel').forEach(function (p) {
+        var ph = p.querySelector('.loc-panel-photo'), src = ph && ph.getAttribute('data-photo');
+        if (src) { ph.style.backgroundImage = 'url(' + src + ')'; p.classList.add('has-photo'); }
+        p.querySelector('.loc-panel-close').addEventListener('click', function () {
+          var id = p.id.replace('loc-panel-', ''); closeAll();
+          var t = document.getElementById('loc-tab-' + id); if (t) t.focus();
+        });
+      });
+      tabs.forEach(function (t) {
+        t.addEventListener('click', function () {
+          var open = t.getAttribute('aria-selected') === 'true';
+          closeAll();
+          if (open) return;
+          t.setAttribute('aria-selected', 'true');
+          var p = document.getElementById(t.getAttribute('aria-controls'));
+          if (p) { p.hidden = false; if (p.getBoundingClientRect().bottom > window.innerHeight) p.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
+        });
+      });
+      var m = /^#loc-(.+)$/.exec(window.location.hash);
+      if (m) { var t0 = document.getElementById('loc-tab-' + m[1]); if (t0) { t0.click(); setTimeout(function(){ t0.scrollIntoView({ block: 'center' }); }, 300); } }
+    })();
+  </script>
 
   <!-- ===== NEARSHORE CALLOUT ===== -->
   <section class="nearshore-callout">
@@ -1138,7 +1225,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <img src="assets/images/logos/logo-white.svg" alt="Global Interconnect, Inc." class="footer-logo" />
-          <p>Global Interconnect (Gii) is a medical device cable and connector specialist that designs, value-engineers and manufactures custom connectors and cable assemblies for energy-based medical devices.</p>
+          <p>Global Interconnect (Gii) is a medical device connector and cable assembly specialist that designs, value-engineers and manufactures custom connectors and cable assemblies for energy-based medical devices.</p>
           <p class="footer-regions">Engineering in the US &middot; Manufacturing in China and Costa Rica</p>
           <div class="footer-certs">
             <span>FDA Registered</span>
@@ -1193,5 +1280,6 @@
 
   <script src="assets/js/main.js"></script>
   <script src="assets/js/chatbot.js"></script>
+  <script src="assets/js/announcement.js"></script>
 </body>
 </html>

@@ -5,14 +5,14 @@
   <link rel="canonical" href="https://www.globalinterconnect.com/expertise/" />
     <meta name="robots" content="noindex, nofollow" /> <!-- STAGING ONLY - remove at launch -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="How Global Interconnect (Gii) works with medical device OEMs: cable and connector cost-downs, program transfers, scale-up, next-generation redesigns, new programs, and custom connector design." />
+  <meta name="description" content="How Global Interconnect (Gii) works with medical device OEMs across the program lifecycle: design support and rapid prototyping, custom connectors, new programs, transfers, scale-up, and ongoing cost-downs." />
   <title>How We Work: Cost-Down, Transfer &amp; New-Program Support | Global Interconnect, Inc.</title>
   <!-- Open Graph -->
   <meta property="og:type"        content="website" />
   <meta property="og:site_name"   content="Global Interconnect, Inc." />
   <meta property="og:url"         content="https://www.globalinterconnect.com/expertise/" />
   <meta property="og:title"       content="How We Work | Global Interconnect, Inc." />
-  <meta property="og:description" content="How Global Interconnect (Gii) works with medical device OEMs: cable and connector cost-downs, program transfers, scale-up, next-generation redesigns, new programs, and custom connector design." />
+  <meta property="og:description" content="How Global Interconnect (Gii) works with medical device OEMs across the program lifecycle: design support and rapid prototyping, custom connectors, new programs, transfers, scale-up, and ongoing cost-downs." />
   <meta property="og:image"       content="https://www.globalinterconnect.com/assets/images/capabilities/validation-process.jpg" />
   <!-- Twitter Card -->
   <meta name="twitter:card"        content="summary_large_image" />
@@ -482,11 +482,15 @@
     .sit-jump { width:min(1100px, calc(100vw - 48px)); position:relative; left:50%; transform:translateX(-50%); margin:28px 0 0; text-align:center; }
     .sit-jump-title { font-size:1.15rem; margin:0 0 14px; color:#1b5e3f; }
     .sit-jump-row { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:8px 8px; }
-    .sit-jump-group { font-size:.72rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:#8BC342; margin:0 4px 0 2px; }
+    .sit-jump-group { font-size:.72rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:#8BC342; margin:0 6px 0 2px; min-width:104px; text-align:right; }
+    .sit-jump-rows { display:inline-flex; flex-direction:column; gap:10px; align-items:flex-start; }
+    .sit-jump-rows .sit-jump-row { justify-content:flex-start; }
+    @media (max-width:760px){ .sit-jump-rows { display:flex; align-items:center; } .sit-jump-rows .sit-jump-row { justify-content:center; } .sit-jump-group { min-width:0; text-align:center; flex-basis:100%; margin:6px 0 0; } }
     .sit-jump-sep { width:1px; height:22px; background:#dfe6dc; margin:0 6px; }
     .sit-pill { display:inline-block; padding:6px 12px; border:1px solid #cfdcc8; border-radius:999px; background:#fff; color:#1b5e3f; font-size:.84rem; font-weight:600; text-decoration:none; white-space:nowrap; transition:background .2s, border-color .2s, color .2s; }
     .sit-pill:hover, .sit-pill:focus-visible { background:#346c2b; border-color:#346c2b; color:#fff; }
     @media (max-width:760px){ .sit-jump { width:auto; left:auto; transform:none; margin:24px 0 0; } .sit-jump-sep { flex-basis:100%; width:0; height:0; margin:2px 0; } }
+    .process-stage { display:block; font-size:.7rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:#8BC342; margin-bottom:12px; }
   </style>
 </head>
 <body>
@@ -536,27 +540,35 @@
 <div class="expertise-banner-overlay"></div>
 <div class="expertise-banner-content">
 <h1>How We Work With Medical Device OEMs</h1>
-<p>Cost-Downs. Transfers. Scaling Up Production. Next-Generation Redesigns. New Programs. Custom Connectors.</p>
+<p>Design Support. Rapid Prototyping. Custom Connectors. New Programs. Transfers. Scaling Up Production. Cost-Downs.</p>
 </div>
 </section>
 <!-- ===== SITUATION PICKER ===== -->
 <section class="expertise-intro">
 <div class="container">
 <div class="expertise-intro-text">
-<p>Every program comes to us with a specific job &mdash; a cost target, a transfer, a new design. Pick yours below to see how we work with you at each stage. (Looking for what we make? See our <a href="../capabilities/">capabilities</a>.)</p>
+<p>Every program comes to us with a specific job &mdash; a cost target, a transfer, a new design. Pick yours below to see how we work with you at each stage of your program &mdash; planning, launch, and sustainment. (Looking for what we make? See our <a href="../capabilities/">capabilities</a>.)</p>
 </div>
 <nav class="sit-jump" aria-label="Jump to your situation">
 <h2 class="sit-jump-title">Where is your program today?</h2>
+<div class="sit-jump-rows">
 <div class="sit-jump-row">
-<span class="sit-jump-group">In production</span>
-<a class="sit-pill" href="#cost-down">Cut cost</a>
+<span class="sit-jump-group">Planning</span>
+<a class="sit-pill" href="#design-support">Design support &amp; prototyping</a>
+<a class="sit-pill" href="#custom-connector">Custom connector</a>
+<a class="sit-pill" href="#next-gen">Next-gen redesign</a>
+</div>
+<div class="sit-jump-row">
+<span class="sit-jump-group">Launch</span>
+<a class="sit-pill" href="#new-program">New program</a>
 <a class="sit-pill" href="#transfer">Transfer to Gii</a>
 <a class="sit-pill" href="#scale">Scale up</a>
-<span class="sit-jump-sep" aria-hidden="true"></span>
-<span class="sit-jump-group">In development</span>
-<a class="sit-pill" href="#custom-connector">Custom connector</a>
-<a class="sit-pill" href="#new-program">New program</a>
-<a class="sit-pill" href="#next-gen">Next-gen cost-down</a>
+</div>
+<div class="sit-jump-row">
+<span class="sit-jump-group">Sustainment</span>
+<a class="sit-pill" href="#cost-down">Cut cost</a>
+<a class="sit-pill" href="#sustaining">Ongoing savings</a>
+</div>
 </div>
 </nav>
 </div>
@@ -565,42 +577,141 @@
 <!-- ===== SITUATIONS ===== -->
 <section class="expertise-areas">
 <div class="container">
-<!-- Cut Cost on an Existing Cable or Connector Assembly -->
-<div class="expertise-area section-anchor" id="cost-down">
+<!-- Design Support & Rapid Prototyping -->
+<div class="expertise-area section-anchor" id="design-support">
 <div class="expertise-area-content">
-<span class="situation-eyebrow">In production today &middot; 01</span>
-<h3>Cut Cost on an Existing Cable or Connector Assembly</h3>
-<p>Any supplier can quote a lower price. Few can systematically find and remove the cost hidden in your BOM, your connector specifications, and your production process. At Gii, cost reduction is how our engineering culture operates &mdash; built into every DFM review, every BOM audit, and every supplier negotiation we run on your behalf.</p>
+<span class="situation-eyebrow">Program Planning &middot; 01</span>
+<h3>Design Support &amp; Rapid Prototyping Before Your Design Is Locked</h3>
+<p>The cheapest time to get a cable or connector right is before the drawing is released. Our design support services put Gii engineers alongside your team early &mdash; reviewing concepts for manufacturability and cost, recommending materials and interconnect architecture, and turning ideas into working prototypes quickly. Your team owns the device design; we make sure the interconnect is buildable, testable, and cost-effective at volume.</p>
 <div class="situation-fit">
 <h4>Sounds like you if…</h4>
 <ul class="fit-list">
-<li>You&rsquo;re paying a premium for branded off-the-shelf connectors</li>
-<li>One assembly involves several components and several suppliers</li>
-<li>Leadership has handed you a cost-down target for a program already in production</li>
-<li>Your volumes have grown, but your unit price hasn&rsquo;t moved</li>
+<li>You&rsquo;re early in development and the interconnect isn&rsquo;t defined yet</li>
+<li>Your engineering team is stretched and needs cable and connector expertise</li>
+<li>You need working prototypes to test a concept or show stakeholders</li>
+<li>You want manufacturing input before the design is frozen</li>
 </ul>
 </div>
 <h4 class="situation-how">How Gii helps</h4>
 <ul>
-<li>Design for Manufacturability (DFM) reviews that find real savings</li>
-<li>Purpose-built custom connectors that replace expensive branded parts</li>
-<li>BOM optimization &mdash; over-specified components and materials identified</li>
-<li>Component consolidation and make-vs-buy analysis</li>
-<li>Open-book cost modeling so you see where every dollar goes</li>
+<li>Design for Manufacturability (DFM) and cost reviews of early concepts</li>
+<li>Material, cable construction, and connector recommendations</li>
+<li>Rapid prototyping with our US-based engineering team</li>
+<li>Existing Gii tooling and components checked first to save time and cost</li>
+<li>One team from prototype to volume production</li>
 </ul>
 <div class="situation-actions">
-<a class="situation-cta" href="../?inquiry=cost-down-review#contact">Request a Free Cost-Down Review</a>
-<a class="situation-proof" href="../how-global-interconnect-changed-the-game-for-a-global-sports-medical-device-manufacturer/">Case study: $7M saved for a $5B orthopedics OEM →</a>
+<a class="situation-cta" href="../?inquiry=design-support#contact">Request a Free DFM Review</a>
+<a class="situation-proof" href="../capabilities/#cap-connectors">See our connector design capabilities →</a>
 </div>
 </div>
 <div class="expertise-area-image">
-<img src="../assets/images/devices/purpose-built-connector.png" alt="Purpose-built custom connector" />
+<img src="../assets/images/capabilities/assembly.jpg" alt="Gii engineers prototyping a cable assembly" />
+</div>
+</div>
+<!-- Design a Connector When Nothing Off-the-Shelf Fits -->
+<div class="expertise-area section-anchor" id="custom-connector">
+<div class="expertise-area-content">
+<span class="situation-eyebrow">Program Planning &middot; 02</span>
+<h3>Design a Connector When Nothing Off-the-Shelf Fits</h3>
+<p>Energy-based devices push interconnects hard &mdash; high voltage, tight profiles, sterilization, and single-use economics. When a branded catalog connector can&rsquo;t meet your requirements or your cost target, Gii&rsquo;s engineers design one that does.</p>
+<div class="situation-fit">
+<h4>Sounds like you if…</h4>
+<ul class="fit-list">
+<li>Catalog connectors force compromises on size, voltage, or mating</li>
+<li>You&rsquo;re building an RF, PFA, cryo, or electrosurgical system</li>
+<li>You need single-use economics without sacrificing performance</li>
+<li>You want a proprietary interface for your system</li>
+</ul>
+</div>
+<h4 class="situation-how">How Gii helps</h4>
+<ul>
+<li>Requirements review: voltage, contact count, mating, sterilization, and cost target</li>
+<li>A purpose-built design &mdash; push-pull, locking, non-locking, or breakaway</li>
+<li>Prototype, test, and refine with our US-based engineering team</li>
+<li>Single-use and reusable options</li>
+<li>Production at volume in China or Costa Rica</li>
+</ul>
+<div class="situation-actions">
+<a class="situation-cta" href="../?inquiry=new-project#contact">Discuss Your Connector</a>
+<a class="situation-proof" href="../capabilities/#cap-connectors">See our connector design capabilities →</a>
+<a class="situation-proof" href="../radio-frequency-rf-ablation-connector-improve-cost-performance/">Read: RF ablation connector design →</a>
+</div>
+</div>
+<div class="expertise-area-image">
+<img src="../assets/images/devices/locking-connector.png" alt="Custom locking connector" />
+</div>
+</div>
+<!-- Cost Down the Next Generation of an Existing Product -->
+<div class="expertise-area section-anchor" id="next-gen">
+<div class="expertise-area-content">
+<span class="situation-eyebrow">Program Planning &middot; 03</span>
+<h3>Cost Down the Next Generation of an Existing Product</h3>
+<p>The best time to take cost out of a cable or connector is when the next generation of your device is on the drawing board. The current design is proven, the volumes are known, and the interconnect is still open to change. Gii engineers review what you build today and design the next version to cost less &mdash; without starting from scratch.</p>
+<div class="situation-fit">
+<h4>Sounds like you if…</h4>
+<ul class="fit-list">
+<li>Your device is in production and the next generation is being scoped</li>
+<li>The current cable or connector works, but costs more than it should</li>
+<li>You&rsquo;d like to replace a branded connector in the redesign</li>
+<li>You want the redesign to improve manufacturability, not just features</li>
+</ul>
+</div>
+<h4 class="situation-how">How Gii helps</h4>
+<ul>
+<li>DFM review of your current assembly and next-generation requirements</li>
+<li>Purpose-built connector designs to replace branded parts</li>
+<li>Component consolidation and material optimization</li>
+<li>Prototypes and first articles from our US-based engineering team</li>
+<li>Production in China or Costa Rica, matched to your volumes</li>
+</ul>
+<div class="situation-actions">
+<a class="situation-cta" href="../?inquiry=next-gen-redesign#contact">Talk About Your Next Generation</a>
+<a class="situation-proof" href="../the-value-engineering-advantage-improving-efficiency-compliance-and-innovation-in-medtech/">White paper: The value engineering advantage →</a>
+</div>
+</div>
+<div class="expertise-area-image">
+<img src="../assets/images/capabilities/molding.jpg" alt="Custom connector molding" />
+</div>
+</div>
+<!-- Bring Us In at the Start of a New Program -->
+<div class="expertise-area section-anchor" id="new-program">
+<div class="expertise-area-content">
+<span class="situation-eyebrow">Program Launch &middot; 04</span>
+<h3>Bring Us In at the Start of a New Program</h3>
+<p>Too many OEMs treat the cable and connector as an afterthought &mdash; something to source once the device is designed. By then, connector choices, materials, and routing are locked in, and every compromise shows up later as cost, schedule slips, or late changes before design freeze. Engage Gii early and our engineers help define the interconnect while it&rsquo;s still easy to get right.</p>
+<div class="situation-fit">
+<h4>Sounds like you if…</h4>
+<ul class="fit-list">
+<li>You&rsquo;re at concept or early development and the interconnect isn&rsquo;t defined yet</li>
+<li>Design freeze is coming and the interconnect still has open questions</li>
+<li>You want manufacturability designed in, not fixed later</li>
+<li>You need a partner who&rsquo;ll still be there at volume production</li>
+</ul>
+</div>
+<h4 class="situation-how">How Gii helps</h4>
+<ul>
+<li>Requirements definition for the cable and connector</li>
+<li>Custom connector design or build-to-print &mdash; whichever fits</li>
+<li>DFM and material review before design freeze</li>
+<li>US-based engineering and rapid prototyping</li>
+<li>Prototypes and first articles built, tested, and validated</li>
+<li>DHR/DHF documentation to support your submissions</li>
+</ul>
+<div class="situation-actions">
+<a class="situation-cta" href="../?inquiry=new-project#contact">Start a New Program</a>
+<a class="situation-proof" href="../accelerating-clinical-trials-for-a-vascular-care-medical-device-company/">Case study: keeping a vascular OEM&rsquo;s clinical trial on schedule →</a>
+<a class="situation-proof" href="../collaboration-communication-and-innovation/">Case study: the reusable surgical device project →</a>
+</div>
+</div>
+<div class="expertise-area-image">
+<img src="../assets/images/capabilities/validation-process.jpg" alt="Engineering and prototyping" />
 </div>
 </div>
 <!-- Transfer a Program Without Disrupting Production -->
 <div class="expertise-area section-anchor" id="transfer">
 <div class="expertise-area-content">
-<span class="situation-eyebrow">In production today &middot; 02</span>
+<span class="situation-eyebrow">Program Launch &middot; 05</span>
 <h3>Transfer a Program Without Disrupting Production</h3>
 <p>Transferring a medical device program &mdash; from OEM internal production, an outgoing supplier, or another CMO &mdash; is one of the most operationally complex things an OEM team can do. Gii has executed these transfers dozens of times. We know where the documentation gaps appear and how to keep production running while a transfer is in progress.</p>
 <div class="situation-fit">
@@ -632,7 +743,7 @@
 <!-- Scale a Program to High Volume -->
 <div class="expertise-area section-anchor" id="scale">
 <div class="expertise-area-content">
-<span class="situation-eyebrow">In production today &middot; 03</span>
+<span class="situation-eyebrow">Program Launch &middot; 06</span>
 <h3>Scale a Program to High Volume</h3>
 <p>The jump from early builds to volume is where programs stall. With Gii, the team that engineered or transferred your interconnect is the team that builds it at scale &mdash; with a single point of accountability, so your team isn&rsquo;t spending its time coordinating vendors.</p>
 <div class="situation-fit">
@@ -662,103 +773,67 @@
 <img src="../assets/images/capabilities/subassembly.jpg" alt="Subassembly production" />
 </div>
 </div>
-<!-- Design a Connector When Nothing Off-the-Shelf Fits -->
-<div class="expertise-area section-anchor" id="custom-connector">
+<!-- Cut Cost on an Existing Cable or Connector Assembly -->
+<div class="expertise-area section-anchor" id="cost-down">
 <div class="expertise-area-content">
-<span class="situation-eyebrow">In development &middot; 04</span>
-<h3>Design a Connector When Nothing Off-the-Shelf Fits</h3>
-<p>Energy-based devices push interconnects hard &mdash; high voltage, tight profiles, sterilization, and single-use economics. When a branded catalog connector can&rsquo;t meet your requirements or your cost target, Gii&rsquo;s engineers design one that does.</p>
+<span class="situation-eyebrow">Program Sustainment &middot; 07</span>
+<h3>Cut Cost on an Existing Cable or Connector Assembly</h3>
+<p>Any supplier can quote a lower price. Few can systematically find and remove the cost hidden in your BOM, your connector specifications, and your production process. At Gii, cost reduction is how our engineering culture operates &mdash; built into every DFM review, every BOM audit, and every supplier negotiation we run on your behalf.</p>
 <div class="situation-fit">
 <h4>Sounds like you if…</h4>
 <ul class="fit-list">
-<li>Catalog connectors force compromises on size, voltage, or mating</li>
-<li>You&rsquo;re building an RF, PFA, cryo, or electrosurgical system</li>
-<li>You need single-use economics without sacrificing performance</li>
-<li>You want a proprietary interface for your system</li>
+<li>You&rsquo;re paying a premium for branded off-the-shelf connectors</li>
+<li>One assembly involves several components and several suppliers</li>
+<li>Leadership has handed you a cost-down target for a program already in production</li>
+<li>Your volumes have grown, but your unit price hasn&rsquo;t moved</li>
 </ul>
 </div>
 <h4 class="situation-how">How Gii helps</h4>
 <ul>
-<li>Requirements review: voltage, contact count, mating, sterilization, and cost target</li>
-<li>A purpose-built design &mdash; push-pull, locking, non-locking, or breakaway</li>
-<li>Prototype, test, and refine with our US-based engineering team</li>
-<li>Single-use and reusable options</li>
-<li>Production at volume in China or Costa Rica</li>
+<li>Design for Manufacturability (DFM) reviews that find real savings</li>
+<li>Purpose-built custom connectors that replace expensive branded parts</li>
+<li>BOM optimization &mdash; over-specified components and materials identified</li>
+<li>Component consolidation and make-vs-buy analysis</li>
+<li>Open-book cost modeling so you see where every dollar goes</li>
 </ul>
 <div class="situation-actions">
-<a class="situation-cta" href="../?inquiry=new-project#contact">Discuss Your Connector</a>
-<a class="situation-proof" href="../capabilities/#cap-connectors">See our connector design capabilities →</a>
-<a class="situation-proof" href="../radio-frequency-rf-ablation-connector-improve-cost-performance/">Read: RF ablation connector design →</a>
+<a class="situation-cta" href="../?inquiry=cost-down-review#contact">Request a Free Cost-Down Review</a>
+<a class="situation-proof" href="../how-global-interconnect-changed-the-game-for-a-global-sports-medical-device-manufacturer/">Case study: $7M saved for a $5B orthopedics OEM →</a>
 </div>
 </div>
 <div class="expertise-area-image">
-<img src="../assets/images/devices/locking-connector.png" alt="Custom locking connector" />
+<img src="../assets/images/devices/purpose-built-connector.png" alt="Purpose-built custom connector" />
 </div>
 </div>
-<!-- Bring Us In at the Start of a New Program -->
-<div class="expertise-area section-anchor" id="new-program">
+<!-- Sustaining Engineering & Ongoing Cost Savings -->
+<div class="expertise-area section-anchor" id="sustaining">
 <div class="expertise-area-content">
-<span class="situation-eyebrow">In development &middot; 05</span>
-<h3>Bring Us In at the Start of a New Program</h3>
-<p>Too many OEMs treat the cable and connector as an afterthought &mdash; something to source once the device is designed. By then, connector choices, materials, and routing are locked in, and every compromise shows up later as cost, schedule slips, or late changes before design freeze. Engage Gii early and our engineers help define the interconnect while it&rsquo;s still easy to get right.</p>
+<span class="situation-eyebrow">Program Sustainment &middot; 08</span>
+<h3>Keep Taking Cost Out After Launch</h3>
+<p>Launch isn&rsquo;t the finish line. As your program matures, we get better at building your assembly &mdash; and we share those savings with you. Our sustaining engineering team stays on your program for its life, bringing proactive, engineered cost-saving proposals and re-quoting as volumes and processes improve, so your unit cost keeps moving in the right direction.</p>
 <div class="situation-fit">
 <h4>Sounds like you if…</h4>
 <ul class="fit-list">
-<li>You&rsquo;re at concept or early development and the interconnect isn&rsquo;t defined yet</li>
-<li>Design freeze is coming and the interconnect still has open questions</li>
-<li>You want manufacturability designed in, not fixed later</li>
-<li>You need a partner who&rsquo;ll still be there at volume production</li>
+<li>Your program has been in production for a while and pricing hasn&rsquo;t changed</li>
+<li>You want a supplier who brings ideas, not just quotes</li>
+<li>Engineering changes keep landing on your desk</li>
+<li>You need a long-term partner for the life of the device</li>
 </ul>
 </div>
 <h4 class="situation-how">How Gii helps</h4>
 <ul>
-<li>Requirements definition for the cable and connector</li>
-<li>Custom connector design or build-to-print &mdash; whichever fits</li>
-<li>DFM and material review before design freeze</li>
-<li>US-based engineering and rapid prototyping</li>
-<li>Prototypes and first articles built, tested, and validated</li>
-<li>DHR/DHF documentation to support your submissions</li>
+<li>Proactive, engineered cost-saving proposals</li>
+<li>Periodic re-quotes as yields, volumes, and processes improve</li>
+<li>Sustaining engineering support, including engineering change control</li>
+<li>Regular program reviews with your dedicated Gii team</li>
 </ul>
 <div class="situation-actions">
-<a class="situation-cta" href="../?inquiry=new-project#contact">Start a New Program</a>
-<a class="situation-proof" href="../accelerating-clinical-trials-for-a-vascular-care-medical-device-company/">Case study: keeping a vascular OEM&rsquo;s clinical trial on schedule →</a>
-<a class="situation-proof" href="../collaboration-communication-and-innovation/">Case study: the reusable surgical device project →</a>
+<a class="situation-cta" href="../?inquiry=cost-down-review#contact">Talk to Us About Your Program</a>
+<a class="situation-proof" href="../quality/">See our quality systems →</a>
 </div>
 </div>
 <div class="expertise-area-image">
-<img src="../assets/images/capabilities/validation-process.jpg" alt="Engineering and prototyping" />
-</div>
-</div>
-<!-- Cost Down the Next Generation of an Existing Product -->
-<div class="expertise-area section-anchor" id="next-gen">
-<div class="expertise-area-content">
-<span class="situation-eyebrow">In development &middot; 06</span>
-<h3>Cost Down the Next Generation of an Existing Product</h3>
-<p>The best time to take cost out of a cable or connector is when the next generation of your device is on the drawing board. The current design is proven, the volumes are known, and the interconnect is still open to change. Gii engineers review what you build today and design the next version to cost less &mdash; without starting from scratch.</p>
-<div class="situation-fit">
-<h4>Sounds like you if…</h4>
-<ul class="fit-list">
-<li>Your device is in production and the next generation is being scoped</li>
-<li>The current cable or connector works, but costs more than it should</li>
-<li>You&rsquo;d like to replace a branded connector in the redesign</li>
-<li>You want the redesign to improve manufacturability, not just features</li>
-</ul>
-</div>
-<h4 class="situation-how">How Gii helps</h4>
-<ul>
-<li>DFM review of your current assembly and next-generation requirements</li>
-<li>Purpose-built connector designs to replace branded parts</li>
-<li>Component consolidation and material optimization</li>
-<li>Prototypes and first articles from our US-based engineering team</li>
-<li>Production in China or Costa Rica, matched to your volumes</li>
-</ul>
-<div class="situation-actions">
-<a class="situation-cta" href="../?inquiry=next-gen-redesign#contact">Talk About Your Next Generation</a>
-<a class="situation-proof" href="../the-value-engineering-advantage-improving-efficiency-compliance-and-innovation-in-medtech/">White paper: The value engineering advantage →</a>
-</div>
-</div>
-<div class="expertise-area-image">
-<img src="../assets/images/capabilities/molding.jpg" alt="Custom connector molding" />
+<img src="../assets/images/capabilities/cleanroom.jpg" alt="Ongoing medical cable assembly production" />
 </div>
 </div>
 </div>
@@ -774,39 +849,45 @@
 
       <div class="process-timeline">
         <div class="process-step">
+          <span class="process-stage">Program Planning</span>
           <div class="process-step-num">1</div>
           <h4>Inquiry &amp;<br />Quote</h4>
           <p>A Gii engineer — not a sales queue — reviews your request and responds within one business day with clarifying questions and a program-specific quote path.</p>
         </div>
 
         <div class="process-step">
+          <span class="process-stage">Program Planning</span>
           <div class="process-step-num">2</div>
           <h4>DFM &amp; Value-Engineering<br />Review</h4>
           <p>Before anything is built, we review your design for hidden cost — over-specified materials, excess contacts, and expensive branded connectors that can be purpose-built for less.</p>
         </div>
 
         <div class="process-step">
+          <span class="process-stage">Program Planning</span>
           <div class="process-step-num">3</div>
-          <h4>Design &amp;<br />Engineering</h4>
+          <h4>Design &amp;<br />Planning</h4>
           <p>Our engineers finalize the cable and connector design — custom or build-to-print — with the regulatory requirements, documentation, and facility strategy for your program defined up front.</p>
         </div>
 
         <div class="process-step">
+          <span class="process-stage">Program Launch</span>
           <div class="process-step-num">4</div>
-          <h4>Prototyping &amp;<br />Validation</h4>
+          <h4>Prototyping, Verification<br />&amp; Validation</h4>
           <p>Prototypes and first articles are built, tested, and validated — process capability, electrical test, and the DHR/DHF documentation your submissions depend on.</p>
         </div>
 
         <div class="process-step">
+          <span class="process-stage">Program Launch</span>
           <div class="process-step-num">5</div>
           <h4>Production<br />Ramp</h4>
-          <p>We launch production at the right facility across our Costa Rica and Asia manufacturing network — qualified and ramped to your volume targets.</p>
+          <p>We launch production at the right facility across our manufacturing network in China and Costa Rica — qualified and ramped to your volume targets.</p>
         </div>
 
         <div class="process-step">
+          <span class="process-stage">Program Sustainment</span>
           <div class="process-step-num">6</div>
-          <h4>Ongoing Management<br />&amp; Cost-Down</h4>
-          <p>We manage production, supply chain, and continuous cost improvement so your team stays focused on your device — not your supplier.</p>
+          <h4>Sustaining Engineering<br />&amp; Cost-Down</h4>
+          <p>We manage production, supply chain, and proactive cost-saving proposals for the life of your program — so your team stays focused on your device, not your supplier.</p>
         </div>
       </div>
     </div>
@@ -863,7 +944,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <img src="../assets/images/logos/logo-white.svg" alt="Global Interconnect, Inc." class="footer-logo" />
-          <p>Global Interconnect (Gii) is a medical device cable and connector specialist that designs, value-engineers and manufactures custom connectors and cable assemblies for energy-based medical devices.</p>
+          <p>Global Interconnect (Gii) is a medical device connector and cable assembly specialist that designs, value-engineers and manufactures custom connectors and cable assemblies for energy-based medical devices.</p>
           <p class="footer-regions">Engineering in the US &middot; Manufacturing in China and Costa Rica</p>
           <div class="footer-certs">
             <span>FDA Registered</span>
